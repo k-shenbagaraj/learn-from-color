@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+*.pt
+.ruff_cache/
