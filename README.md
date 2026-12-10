@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://k-shenbagaraj.github.io/learn-from-color/"><img alt="Project page" height="26" src="assets/link-project-page.svg"></a>
-  <a href="https://k-shenbagaraj.github.io/learn-from-color/paper.pdf"><img alt="Paper" height="26" src="assets/link-paper.svg"></a>
+  <a href="https://arxiv.org/abs/2612.14063"><img alt="Paper" height="26" src="assets/link-paper.svg"></a>
   <a href="https://k-shenbagaraj.github.io/learn-from-color/data/"><img alt="Download data" height="26" src="assets/link-download-data.svg"></a>
   <a href="https://huggingface.co/shenbax/learn-from-color"><img alt="Model weights" height="26" src="assets/link-model-weights.svg"></a>
 </p>
@@ -80,6 +80,6 @@ Point clouds must contain `x`, `y`, `z`, `range` (mm), `reflectivity`, and `ring
 
 ## Citation
 
-If you use this code, model, or dataset, please cite *Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors* by Shenbagaraj Kannapiran, Junmin Liu, Ian Miller, Vibhor Sood, Eric Eaton, and Camillo Jose Taylor. [Paper PDF](https://k-shenbagaraj.github.io/learn-from-color/paper.pdf)
+If you use this code, model, or dataset, please cite *Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors* by Shenbagaraj Kannapiran, Junmin Liu, Ian Miller, Vibhor Sood, Eric Eaton, and Camillo Jose Taylor. [arXiv:2612.14063 (2026)](https://arxiv.org/abs/2612.14063)
 
 This release covers inference. Training code is planned after paper acceptance.
