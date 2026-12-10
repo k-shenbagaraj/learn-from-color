@@ -82,4 +82,16 @@ Point clouds must contain `x`, `y`, `z`, `range` (mm), `reflectivity`, and `ring
 
 If you use this code, model, or dataset, please cite *Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors* by Shenbagaraj Kannapiran, Junmin Liu, Ian Miller, Vibhor Sood, Eric Eaton, and Camillo Jose Taylor. [arXiv:2612.14063 (2026)](https://arxiv.org/abs/2612.14063)
 
+```bibtex
+@misc{kannapiran2026learncolordeployit,
+  title={Learn from Color, Deploy without it: Open-Vocabulary LiDAR Segmentation across Sensors},
+  author={Shenbagaraj Kannapiran and Junmin Liu and Ian Miller and Vibhor Sood and Eric Eaton and Camillo Jose Taylor},
+  year={2026},
+  eprint={2612.14063},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.14063},
+}
+```
+
 This release covers inference. Training code is planned after paper acceptance.
